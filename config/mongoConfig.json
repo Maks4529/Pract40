@@ -1,0 +1,19 @@
+{
+    "development": {
+        "host": "127.0.0.1",
+        "port": 27017,
+        "dbName": "trade_db_development"
+    },
+    "test": {
+        "host": "127.0.0.1",
+        "port": 270017,
+        "db_name": "trade_db_test"
+    },
+    "prodaction": {
+        "host": "127.0.0.1",
+        "port": 270017,
+        "db_name": "trade_db_prodaction",
+        "user": "",
+        "password": ""
+    }
+}
